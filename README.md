@@ -1,16 +1,26 @@
-# React + Vite
+# HTML + CSS + React App
+Here is a screenshot of the application:
+<img width="1902" height="887" alt="TodoAppSc" src="https://github.com/user-attachments/assets/1250ac3a-7633-4c54-a11e-599fe1268f56" />
+You can view and run this project in two ways:
+# 1.Fast preview in StackBlitz
+Click the link to open:
+src ="https://stackblitz.com/edit/vitejs-vite-wm9t3wnk?file=src%2FApp.jsx,src%2Findex.css&terminal=dev"
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+*Once opened, StackBlitz will automatically install dependencies and start the development server.
 
-Currently, two official plugins are available:
+# 2. Local Setup (Standard Installation)
+If you prefer to run the app locally on your machine, follow these steps:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Prerequisites:
+* Node.js (v18 or higher)
+* npm (v9 or higher)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Steps to follow (in your Terminal):
+1. **Clone the repository:**
+git clone [https://github.com/MelisaA-05/Todo-App-Project.git]
+2. **Install dependencies:**
+npm install
+3. **Start the application:**
+npm run dev
+4. **Open in browser:**
+Go to the URL shown in your terminal (usually http://localhost:5173).
